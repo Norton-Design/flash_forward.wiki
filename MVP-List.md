@@ -12,6 +12,7 @@ Routes are searchable by State, Subregion, Quality (implemented after Ratings ar
 Users can post photos onto routes to share with others.
 7. Comments (1 day) 
 Routes and Photos can both have Comments.
+---
 ###BONUS: User Dashboard
 This is a essential component for all of the other bonus functionality, but isn't needed for the core premise of the site (that's what drives it's current position in the hierarchy).
 ###BONUS: "You and this route" (NAME WILL CHANGE)
