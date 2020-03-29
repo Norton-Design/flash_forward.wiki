@@ -8,20 +8,24 @@ Flash-Forward, a Mountain Project clone, is a site where climbers can find the c
 ### 3. **New account creation, login, with guest and demo options** (2 Days)
 ### 4. **Climbing directory** (2 days)
 - The entire catalog of climbing routes in the US separated out by state, and then subregion, with the number of routes displayed.
+- Besides the route vitals (grade, location, length...), routes will have a description of what a climber can expect from the ascend, and a guide to the protection requirements to do the ascend safely.
 ### 5. **Route Finder** (2 days)
-- Routes are searchable by State, Subregion, Quality (implemented after Ratings are created), Difficulty (ranging from V0 to V17), Type of climbing, and number of Pitches
+- Routes are searchable by state, subregion, quality (implemented after ratings are created), difficulty (ranging from V0 to V17), type of climbing, and number of pitches
 ### 6. **Photos** (1 day)
 - Users can post photos onto routes to share with others.
 ### 7. **Comments** (1 day) 
-- Routes and Photos can both have Comments.
+- Users will be able to add comments to both routes and photos.
+
 ---
+
 ### BONUS: User Dashboard
 This is a essential component for all of the other bonus functionality, but isn't needed for the core premise of the site (that's what drives it's current position in the hierarchy).
 ### BONUS: "You and this route" (NAME WILL CHANGE)
-This is two-part piece: (1) The creation of a "relationship" widget that will sit on a route and display options to Rate the route on enjoyment, and difficulty and add it to your Future Projects list (a later bonus feature) and (2) the creation of the Ratings feature were Routes and Photos can have Ratings.
+- The creation of a "relationship" widget that will sit on a route and display options to rate the route on enjoyment, and difficulty and add it to your "Future Projects" list (a later bonus feature).
+- The creation of the ratings feature were routes and photos can have Ratings.
 ### BONUS:  Future Projects: 
-This is a sort of climber's wish list for routes.
+- This is a sort of climber's wish list for routes.
 ### BONUS: Climbing Map
-Using Google Maps, set up a live map that displays all the given routes within the area of the map. This is probably going to be the hardest part of the entire project.
+- Using Google Maps, set up a live map that displays all the given routes within the area of the map. This is probably going to be the hardest part of the entire project.
 ###BONUS: Partner Finder
-User have the ability to change their "Seeking Partner" status to open communicate with other climbers of their skill levels, experience and such, and area, availability; main portion of the feature is done through a search.
+- User have the ability to change their "Seeking Partner" status to open communicate with other climbers of their skill levels, experience and such, and area, availability; main portion of the feature is done through a search.
