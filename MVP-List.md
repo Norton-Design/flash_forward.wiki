@@ -9,11 +9,11 @@ Flash-Forward, a Mountain Project clone, is a site where climbers can find the c
 ### 4. **Climbing directory** (2 days)
 - The entire catalog of climbing routes in the US separated out by state, and then subregion, with the number of routes displayed.
 ### 5. **Route Finder** (2 days)
-: Routes are searchable by State, Subregion, Quality (implemented after Ratings are created), Difficulty (ranging from V0 to V17), Type of climbing, and number of Pitches
+- Routes are searchable by State, Subregion, Quality (implemented after Ratings are created), Difficulty (ranging from V0 to V17), Type of climbing, and number of Pitches
 ### 6. **Photos** (1 day)
-: Users can post photos onto routes to share with others.
+- Users can post photos onto routes to share with others.
 ### 7. **Comments** (1 day) 
-: Routes and Photos can both have Comments.
+- Routes and Photos can both have Comments.
 ---
 ### BONUS: User Dashboard
 This is a essential component for all of the other bonus functionality, but isn't needed for the core premise of the site (that's what drives it's current position in the hierarchy).
