@@ -19,7 +19,7 @@ Flash-Forward, a Mountain Project clone, is a site where climbers can find the c
 ---
 
 ### BONUS: User Dashboard
-This is a essential component for all of the other bonus functionality, but isn't needed for the core premise of the site (that's what drives it's current position in the hierarchy).
+- This is a essential component for all of the other bonus functionality, but isn't needed for the core premise of the site (that's what drives it's current position in the hierarchy).
 ### BONUS: "You and this route" (NAME WILL CHANGE)
 - The creation of a "relationship" widget that will sit on a route and display options to rate the route on enjoyment, and difficulty and add it to your "Future Projects" list (a later bonus feature).
 - The creation of the ratings feature were routes and photos can have Ratings.
