@@ -51,20 +51,50 @@
 | `updated_at` | datetime | not null |
 - `user_id` references `users`
 - `route_id` references `routes`
-- index on `user`
+- index on `user_id`
+- index on `route_id`
+
 ---
 
 ## `comments`
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
-
+| `user_id` | string | not null, foreign_key |
+| `commentable_type` | string | not null |
+| `commentable_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `user_id` references `users`
+- polymorphic association: `commentable_type` references `routes` or `photos`
+- polymorphic association: `commentable_id` references the id of `routes` or `photos`
 
 ---
 
 ## `ratings`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `route_id` | integer | not null, indexed, foreign key |
+| `rating` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `user_id` references `users`
+- `route_id` references `routes`
+- index on `[:user_id, :route_id], unique: true`
 
 ---
 
 ## `projects`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `route_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `user_id` references `users`
+- `route_id` references `routes`
+- index on `[:user_id, :route_id], unique: true`
 
