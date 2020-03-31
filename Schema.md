@@ -1,31 +1,32 @@
 # Database Schema
 
-##  Users
+##  `users`
 | ----------- | ----------- | ----------- |
- | Column Name | Data Type | Details |
+ | **Column Name** | **Data Type** | **Details** |
 | `id` | integer | not null, primary key |
-| email | string | not null, indexed, unique |
-| name | string | not null |
-| password_digest | string | not null |
-| session_token | string | not null |
+| `email` | string | not null, indexed, unique |
+| `name` | string | not null |
+| `password_digest` | string | not null |
+| `session_token` | string | not null |
+| ----------- | ----------- | ----------- |
 
 ---
 
-## Routes
+## `routes`
 
 ---
 
-## Photos
+## `photos`
 
 ---
 
-## Comments
+## `comments`
 
 ---
 
-## Ratings
+## `ratings`
 
 ---
 
-## Projects
+## `projects`
 
