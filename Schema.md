@@ -35,7 +35,7 @@
 | `updated_at` | datetime | not null |
 - `mod_id` references `users`
 - index on `mod_id`
-- index on `difficulty`, to aid searches
+- index on `difficulty`, to aid search
 - index on `type`, to aid search
 - index on `state`, to aid search
 - index on `region`, to aid search
