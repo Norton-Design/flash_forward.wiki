@@ -20,7 +20,7 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
-| `difficulty` | integer | not null, indexed |
+| `difficulty` | string | not null, indexed |
 | `type` | string | not null, indexed |
 | `state` | string | not null, indexed |
 | `region` | string | not null, indexed |
