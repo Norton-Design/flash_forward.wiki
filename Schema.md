@@ -21,6 +21,7 @@
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
 | `difficulty` | string | not null, indexed |
+| `pitches` | integer | not null, indexed |
 | `type` | string | not null, indexed |
 | `state` | string | not null, indexed |
 | `region` | string | not null, indexed |
@@ -35,9 +36,10 @@
 - `mod_id` references `users`
 - index on `mod_id`
 - index on `difficulty`, to aid searches
-- index on `type`, to aid searches
-- index on `state`, to aid searches
-- index on `region`, to aid searches
+- index on `type`, to aid search
+- index on `state`, to aid search
+- index on `region`, to aid search
+- index on `pitches`, to aid search
 
 ---
 
