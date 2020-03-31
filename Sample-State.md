@@ -86,6 +86,6 @@
         photo: ["Photo must be uploaded to post"],
         route: ["All fields must be filled to create a new route"]
     },
-    session: {currentUserId: 30}
+    session: {currentUserId: 20}
 }
 ```
