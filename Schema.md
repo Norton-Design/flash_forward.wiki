@@ -61,6 +61,7 @@
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
 | `user_id` | string | not null, foreign_key |
+| `body` | string | not null |
 | `commentable_type` | string | not null |
 | `commentable_id` | integer | not null |
 | `created_at` | datetime | not null |
