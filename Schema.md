@@ -8,6 +8,7 @@
 | `name` | string | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
+| `mod_status` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `email, unique: true`
@@ -16,14 +17,48 @@
 ---
 
 ## `routes`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+| `difficulty` | integer | not null, indexed |
+| `type` | string | not null, indexed |
+| `state` | string | not null, indexed |
+| `region` | string | not null, indexed |
+| `elevation` | integer | not null |
+| `gps_loc` | string | not null |
+| `name` | string | not null |
+| `description` | string | not null |
+| `protection` | string | not null |
+| `mod_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `mod_id` references `users`
+- index on `mod_id`
+- index on `difficulty`, to aid searches
+- index on `type`, to aid searches
+- index on `state`, to aid searches
+- index on `region`, to aid searches
 
 ---
 
 ## `photos`
-
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `route_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `user_id` references `users`
+- `route_id` references `routes`
+- index on `user`
 ---
 
 ## `comments`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+
 
 ---
 
