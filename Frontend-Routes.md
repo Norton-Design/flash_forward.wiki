@@ -13,5 +13,11 @@ Routes and their corresponding components that will be hooked between `NavBar` a
    - `Splash`
 - `/routes/:route_id`
    - `RouteShow`
-- `/user/:user_id
+- `/user/:user_id`
    - `ProfileComponent`
+- `/route-finder?`
+   - `FinderComponent`
+- `/edit/comment/:comment_id
+   - `EditForm`
+- `/share/photo?:photo_id
+   - `SharePhoto`
