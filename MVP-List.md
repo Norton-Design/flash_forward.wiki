@@ -5,6 +5,8 @@ Flash-Forward, a Mountain Project clone, is a site where climbers can find the c
 ## Key Feature Set:
 ### 1. **Hosting on Heroku**
 ### 2. **New account creation, login, with guest and demo options** (2 Days)
+- As with the site being modeled, guests that have not logged in will have access to read most pages of the site, except for those with the remaining CRUD functionalities.
+- Users that have logged in will be able to create (and destroy) comments, post (and destroy) photos. Users that have moderator status can create, destroy and update routes.
 ### 3. **Climbing directory** (2 days)
 - The entire catalog of climbing routes in the US separated out by state, and then subregion, with the number of routes displayed.
 - Besides the route vitals (grade, location, length...), routes will have a description of what a climber can expect from the ascend, and a guide to the protection requirements to do the ascend safely.
