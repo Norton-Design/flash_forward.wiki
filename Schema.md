@@ -56,10 +56,10 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
-| `parent_area` | integer | indexed, foreign key |
+| `parent_area_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `parent_area` is self referential 
+- `parent_area_id` is self referential 
 - index on `parent_area`
 
 ---
