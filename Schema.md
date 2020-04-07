@@ -23,20 +23,19 @@
 | `id` | integer | not null, primary key |
 | `difficulty` | string | not null, indexed |
 | `pitches` | integer | not null, indexed |
-| `type` | string | not null, indexed |
-| `state` | string | not null, indexed |
-| `region` | string | not null, indexed |
+| `route_type` | string | not null, indexed |
+| `area_id` | integer | not null, indexed |
 | `elevation` | integer | not null |
 | `gps_loc` | string | not null |
 | `name` | string | not null |
 | `description` | string | not null |
 | `protection` | string | not null |
+| `shared_by` | id | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `difficulty`, to aid search
 - index on `type`, to aid search
-- index on `state`, to aid search
-- index on `region`, to aid search
+- index on `area_id`, to aid search
 - index on `pitches`, to aid search
 
 ---
@@ -50,6 +49,19 @@
 - joins table connecting routes to their moderators
 - index on `route_id`
 - index on `mod_id`
+
+---
+
+## `areas`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+| `parent_area` | integer | indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- `parent_area` is self referential 
+- index on `parent_area`
+
 ---
 
 ## `photos`
