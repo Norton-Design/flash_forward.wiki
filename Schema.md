@@ -31,17 +31,25 @@
 | `name` | string | not null |
 | `description` | string | not null |
 | `protection` | string | not null |
-| `mod_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `mod_id` references `users`
-- index on `mod_id`
 - index on `difficulty`, to aid search
 - index on `type`, to aid search
 - index on `state`, to aid search
 - index on `region`, to aid search
 - index on `pitches`, to aid search
 
+---
+
+## `route_moderators`
+| **Column Name** | **Data Type** | **Details** |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary key |
+| `route_id` | integer | not null |
+| `mod_id` | integer | not null |
+- joins table connecting routes to their moderators
+- index on `route_id`
+- index on `mod_id`
 ---
 
 ## `photos`
