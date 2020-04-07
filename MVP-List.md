@@ -4,17 +4,17 @@ Flash-Forward, a Mountain Project clone, is a site where climbers can find the c
 
 ## Key Feature Set:
 ### 1. **Hosting on Heroku**
-### 2. **Production README** (0.5 days)
-### 3. **New account creation, login, with guest and demo options** (2 Days)
-### 4. **Climbing directory** (2 days)
+### 2. **New account creation, login, with guest and demo options** (2 Days)
+### 3. **Climbing directory** (2 days)
 - The entire catalog of climbing routes in the US separated out by state, and then subregion, with the number of routes displayed.
 - Besides the route vitals (grade, location, length...), routes will have a description of what a climber can expect from the ascend, and a guide to the protection requirements to do the ascend safely.
-### 5. **Route Finder** (2 days)
+### 4. **Route Finder** (2 days)
 - Routes are searchable by state, subregion, quality (implemented after ratings are created), difficulty (ranging from V0 to V17), type of climbing, and number of pitches
-### 6. **Photos** (1 day)
+### 5. **Photos** (1 day)
 - Users can post photos onto routes to share with others.
-### 7. **Comments** (1 day) 
+### 6. **Comments** (1 day) 
 - Users will be able to add comments to both routes and photos.
+### 7. **Production README** (0.5 days)
 
 ---
 
