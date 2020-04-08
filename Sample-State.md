@@ -81,13 +81,11 @@
         users: {
             2: {
                 id: 2,
-                email: "slopersaretheworst@test.com",
                 name: "Sally",
                 lastName: "Smith"
             },
             20: {
                 id: 20,
-                email: "wheresmyrope@test.com",
                 firstName: "Wally",
                 lastName: "J"
             },
