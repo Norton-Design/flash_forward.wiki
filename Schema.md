@@ -61,7 +61,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `parent_id` is self referential 
-- index on `parent_area`
+- index on `parent_id`
 
 ---
 
