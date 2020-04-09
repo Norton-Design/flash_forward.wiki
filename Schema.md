@@ -44,8 +44,8 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
-| `route_id` | integer | not null |
-| `mod_id` | integer | not null |
+| `route_id` | integer | not null, foreign key |
+| `mod_id` | integer | not null, foreign key |
 - joins table connecting routes to their moderators
 - index on `route_id`
 - index on `mod_id`
