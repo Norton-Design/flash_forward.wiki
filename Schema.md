@@ -26,7 +26,6 @@
 | `route_type` | string | not null, indexed |
 | `area_id` | integer | not null, indexed |
 | `elevation` | integer | not null |
-| `gps_loc` | string | not null |
 | `name` | string | not null |
 | `description` | string | not null |
 | `protection` | string | not null |
@@ -58,6 +57,9 @@
 | `id` | integer | not null, primary key |
 | `parent_id` | integer | indexed, foreign key |
 | `name` | string | not null |
+| `description` | string | not null |
+| `lat` | float | not null |
+| `lng` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `parent_id` is self referential 
