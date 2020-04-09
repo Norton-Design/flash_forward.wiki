@@ -34,7 +34,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `difficulty`, to aid search
-- index on `type`, to aid search
+- index on `route_type`, to aid search
 - index on `area_id`, to aid search
 - index on `pitches`, to aid search
 
