@@ -30,7 +30,7 @@
 | `name` | string | not null |
 | `description` | string | not null |
 | `protection` | string | not null |
-| `shared_by` | id | not null |
+| `shared_by` | id | not null, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `difficulty`, to aid search
